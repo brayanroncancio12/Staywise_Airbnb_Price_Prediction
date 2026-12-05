@@ -1,0 +1,12 @@
+mlflow==2.22.5
+SQLAlchemy>=2.0,<2.1      # mlflow 2.22 breaks with SQLAlchemy 2.1
+boto3==1.44.19
+pandas==2.3.3
+numpy==2.5.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+ipykernel==7.4.0
+nbconvert==7.17.2
+python-dotenv==1.2.4

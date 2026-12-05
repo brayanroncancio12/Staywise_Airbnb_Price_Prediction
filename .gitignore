@@ -1,0 +1,30 @@
+# Secret - NEVER commit
+.env
+.aws/
+credentials
+*.pem
+
+# Dataset (the source of truth is AWS S3)
+data/*
+!data/.gitkeep
+
+# MLflow runs, registry and artifacts (created again when the notebook runs)
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Python environment
+.venv/
+venv/
+
+# Jupyter auto-saves
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# macOS system files
+.DS_Store
+
+# Editor settings
+.vscode/
