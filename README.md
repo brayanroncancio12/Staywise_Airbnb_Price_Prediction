@@ -160,12 +160,13 @@ model.predict(new_listings)   # returns the price in USD
 
 ## AI usage
 
-I used **Claude Code (Anthropic)** in this assignment. I was late with the submission, so I asked it to build the pipeline quickly and explain it to me afterwards. It helped me with:
-- Writing the notebook code (S3 upload/read with boto3, cleaning, feature engineering, the 6 models and the MLflow tracking and registry)
-- Setting up AWS: creating the IAM user, the access key and `aws configure`
-- Taking the MLflow UI screenshots and writing this README
+I used **Claude Code (Anthropic)** during this assignment. It helped me with:
 
-I provided the dataset and the data dictionary, created the AWS account, IAM user and access key, and reviewed the results.
+* Understanding concepts 
+* Taking the MLflow UI screenshots, and writing and correcting the English of the findings and this README
+
+
+I also used **VS Code** to run and check the notebook.
 
 **Cases where the AI was wrong or had to fix something:**
 1. **The first version chose the best model using the test set.** That leaks test information into the model selection. It was changed to choose with the 5-fold cross-validation RMSE, and the winner changed from Random Forest to HistGradientBoosting. Lesson: the test set is only for the final evaluation.
