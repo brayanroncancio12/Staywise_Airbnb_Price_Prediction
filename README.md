@@ -1,6 +1,10 @@
 # StayWise: Airbnb Price Prediction with MLflow & AWS S3
 
-**AML 3303** · Brayan Roncancio (c0966032) · Lambton College
+Suggests a nightly price for a new Airbnb listing. I trained and compared 6 models on 48,895 New York listings. The final model has an average error of **$41.86** and an R² of **0.50** on 9,607 test listings.
+
+**Tools:** Python, pandas, scikit-learn, MLflow (tracking and model registry), AWS S3
+
+By Brayan Roncancio. Course project for the AI & Machine Learning postgraduate program at Lambton College.
 
 ## Problem
 
