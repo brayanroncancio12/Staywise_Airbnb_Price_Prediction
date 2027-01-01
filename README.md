@@ -52,7 +52,7 @@ In this project I built a regression model that predicts `price` (USD per night)
      cp .env.example .env
      ```
    - Put the dataset in `data/listings.csv`. The notebook uploads it to S3 and then reads it back from S3.
-4. Open `StayWise_Airbnb_Price_Prediction_c0966032.ipynb` and run all the cells from top to bottom (about 2 minutes).
+4. Open `StayWise_Airbnb_Price_Prediction.ipynb` and run all the cells from top to bottom (about 2 minutes).
 5. Open the MLflow UI to see the runs and the registered model:
    ```bash
    mlflow ui --backend-store-uri sqlite:///mlflow.db --port 5000
@@ -180,7 +180,7 @@ I also used **VS Code** to run and check the notebook.
 ## Repository structure
 
 ```
-├── StayWise_Airbnb_Price_Prediction_c0966032.ipynb   # main notebook
+├── StayWise_Airbnb_Price_Prediction.ipynb   # main notebook
 ├── images/                                          # EDA, model comparison, feature importance plots
 ├── screenshots/                                     # MLflow UI screenshots
 ├── docs/data_dictionary.docx                        # column descriptions
